@@ -1,0 +1,6 @@
+image: custom_map.png
+resolution: 0.06367
+origin: [-61.0,-69.0, 0.000000]
+negate: 0
+occupied_thresh: 0.45
+free_thresh: 0.196
